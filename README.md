@@ -1,0 +1,1 @@
+# kassenbot-privacy
